@@ -4,18 +4,18 @@
   "Install Lightkey Remote.command": "ef6a967d534b0a420582fb19737ab5486ca1d5181b1004dcb9a22d776fe8af7a",
   "LICENSE": "0069bad9e4abe08511166197babe30deeb7abd3553814ff35083a5fd877d0f94",
   "README.md": "c821979a3059e72a2f8aac2d102e709e970d56cc4d2e06d14624e49f0ca28065",
-  "VERSION": "9d8c94f1ad3ea96b1e2ac4914fda4cb93c76b4a3e0d8cc6dd8976d6c0b227d15",
+  "VERSION": "179a5390966e85c2071a87c1b31de13df67460665196f6529f8c4986842f81e5",
   "assets/AppIcon.icns": "23963aadad50be1adc423f2d219a4bd78b1e07d480ade75746d6508a2060b415",
-  "compiled/lightkey_remote.cpython-310.bin": "fa73f7c08bb70a657493f9e5ddaf2d220d7245a275d414973b0e7c6fbf8d4193",
-  "compiled/lightkey_remote.cpython-311.bin": "575d090de656fdf47e3f599fe0ba31bf95d8f04c833a41ab2600162196416245",
-  "compiled/lightkey_remote.cpython-312.bin": "9f2b94c6e39d7f6ee2f6acc4178b7ba4d11c9ed5c4b7677d96d486f237a85c01",
-  "compiled/lightkey_remote.cpython-313.bin": "ec99f55ff2bc7c49e9b7902b5b822847ae55ed572ec7ce0fdc15fc6af2e159cd",
-  "compiled/lightkey_remote.cpython-314.bin": "27239e347d6058c483011ebb25e24687d07f4df84460c6db829f690809f650d7",
-  "compiled/lightkey_remote.cpython-39.bin": "956f9f328153b653bec884887c615987991533db43b73434822bff039e7fa17b",
+  "compiled/lightkey_remote.cpython-310.bin": "1203387117a437fc24825e8b465894615c78b5a47c1596b91f35d7ef82ca4f82",
+  "compiled/lightkey_remote.cpython-311.bin": "fd6bedeeb883a158ee00fc329e42eb2568e75d3952d4bc7e17d4ec623a291db8",
+  "compiled/lightkey_remote.cpython-312.bin": "9712b3a904e73f1dd6de32ad6c86dca68841159bed58f8cc5d5d2b0b4e404187",
+  "compiled/lightkey_remote.cpython-313.bin": "19096e95e9836d4f3c37c99dcba865a7bd37ddbcb7c0c1d540f3ec375cf33dac",
+  "compiled/lightkey_remote.cpython-314.bin": "6b6e283d571de09109781146a872763be2d34ce8d9ac9f7bbc4a21f65756de27",
+  "compiled/lightkey_remote.cpython-39.bin": "da90dbdb9eec1de8a266423fa51638c90f63a6cca86971e02868a5cd82d14fa8",
   "install.sh": "eadaa25c1953903f251067123c60986bfb59c3973e0a735405e8b5b2ad2689a3",
   "lightkey_remote.py": "cd61423f143ed2375defeca2cad345cc0a2e62de38bd84f7c33e7e8e720ba11e",
-  "screenshot-ipad.png": "6e7986f1aee73ac90c36439ccc8e64ee9580e3c2e34a05cf6a127a31e241eb5c",
-  "screenshot-setup.png": "3ea7e642bfabdc969856ad43148114339e2a7a3e6223bd9d04e78c5271c11ac9"
+  "screenshot-ipad.png": "47a33e1a86dc476cdd1775155ccc01288819c7cab3a8af9937af1cad7ea5dbff",
+  "screenshot-setup.png": "65c79804e18f54c5508163114d672fae45282342b565fdd6e4c08786c18d2e86"
  },
- "version": "0.9.0"
+ "version": "0.9.1"
 }
