@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-25",
+ "files": {
+  "Install Lightkey Remote.command": "ef6a967d534b0a420582fb19737ab5486ca1d5181b1004dcb9a22d776fe8af7a",
+  "LICENSE": "0069bad9e4abe08511166197babe30deeb7abd3553814ff35083a5fd877d0f94",
+  "README.md": "c821979a3059e72a2f8aac2d102e709e970d56cc4d2e06d14624e49f0ca28065",
+  "VERSION": "a66780da23103beaf12432b418508966b31a2a3a787f9468a5b6cdaa8667c1ef",
+  "assets/AppIcon.icns": "23963aadad50be1adc423f2d219a4bd78b1e07d480ade75746d6508a2060b415",
+  "compiled/lightkey_remote.cpython-310.bin": "51855b5c7e51e97bd1c89d96900974a2e581ce5006e1e38500fa125df2c514c9",
+  "compiled/lightkey_remote.cpython-311.bin": "dc4644abd766953b47ab5e0d09489c9517bfe57801a6b05b52e75bc465b2dcdc",
+  "compiled/lightkey_remote.cpython-312.bin": "1e9d8e149fd61ad92ef90cf78e09c4e07900fbe36b4571e374136ae3afa91828",
+  "compiled/lightkey_remote.cpython-313.bin": "2f1726f6613275206ae0c510e75b37589e4fae88e5b4ac5a34946aa18516b5e7",
+  "compiled/lightkey_remote.cpython-314.bin": "278ff917654dfb0f6d3c0c4244fd2740e8a4eacd0fa15bd9c1e35c3f8a142639",
+  "compiled/lightkey_remote.cpython-39.bin": "62e792af94d3741202f762b51c293d04d9711088f9032210a5ab5aef4a147098",
+  "install.sh": "eadaa25c1953903f251067123c60986bfb59c3973e0a735405e8b5b2ad2689a3",
+  "lightkey_remote.py": "f5c46440e70268375369b62c57d14fdc4d37c8d7436a3fcbf0d53e0da880a942",
+  "screenshot-ipad.png": "3861a50b6cc78fc11bd6655a6b6b5824eb06ef2ac25a211d21a7e2b43742c8df",
+  "screenshot-setup.png": "c461fd10bc3391a71f419ea807068a31fc506dd2cf0383e278328cb4313b3603"
+ },
+ "version": "0.8.0"
+}
