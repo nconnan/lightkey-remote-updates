@@ -4,18 +4,18 @@
   "Install Lightkey Remote.command": "ef6a967d534b0a420582fb19737ab5486ca1d5181b1004dcb9a22d776fe8af7a",
   "LICENSE": "0069bad9e4abe08511166197babe30deeb7abd3553814ff35083a5fd877d0f94",
   "README.md": "c821979a3059e72a2f8aac2d102e709e970d56cc4d2e06d14624e49f0ca28065",
-  "VERSION": "aaf6721dc37c40b4233accfc081f25776ff3bd1d2a4b9d5cea760d1c2cf86665",
+  "VERSION": "9d8c94f1ad3ea96b1e2ac4914fda4cb93c76b4a3e0d8cc6dd8976d6c0b227d15",
   "assets/AppIcon.icns": "23963aadad50be1adc423f2d219a4bd78b1e07d480ade75746d6508a2060b415",
-  "compiled/lightkey_remote.cpython-310.bin": "dc43c9e4b6ca4ed9d5293da069a9f186ec96684a36605c8e56ebeb02152be20a",
-  "compiled/lightkey_remote.cpython-311.bin": "6da5842143b9382cab0bbf1ebecf9a42aa6c99257df21773b907c71c063e85b7",
-  "compiled/lightkey_remote.cpython-312.bin": "ca94c2f3e38bbb324345bd259e6b09c2c162bfa0c96ae28c1b607d527e643495",
-  "compiled/lightkey_remote.cpython-313.bin": "d4f5f3667dee891f5af3c7a035c4137c793f1a8b240764c8ce6efe3fbe92a36c",
-  "compiled/lightkey_remote.cpython-314.bin": "ef5821214ddc222a00b0c17fd25205a4b3cac4c2e7f1eec4fc5791f6207411cb",
-  "compiled/lightkey_remote.cpython-39.bin": "8a39dbd3db3b13b32b27d7306c627fbbb151659ee9f799b9d091254aa25f30ef",
+  "compiled/lightkey_remote.cpython-310.bin": "fa73f7c08bb70a657493f9e5ddaf2d220d7245a275d414973b0e7c6fbf8d4193",
+  "compiled/lightkey_remote.cpython-311.bin": "575d090de656fdf47e3f599fe0ba31bf95d8f04c833a41ab2600162196416245",
+  "compiled/lightkey_remote.cpython-312.bin": "9f2b94c6e39d7f6ee2f6acc4178b7ba4d11c9ed5c4b7677d96d486f237a85c01",
+  "compiled/lightkey_remote.cpython-313.bin": "ec99f55ff2bc7c49e9b7902b5b822847ae55ed572ec7ce0fdc15fc6af2e159cd",
+  "compiled/lightkey_remote.cpython-314.bin": "27239e347d6058c483011ebb25e24687d07f4df84460c6db829f690809f650d7",
+  "compiled/lightkey_remote.cpython-39.bin": "956f9f328153b653bec884887c615987991533db43b73434822bff039e7fa17b",
   "install.sh": "eadaa25c1953903f251067123c60986bfb59c3973e0a735405e8b5b2ad2689a3",
-  "lightkey_remote.py": "f5c46440e70268375369b62c57d14fdc4d37c8d7436a3fcbf0d53e0da880a942",
-  "screenshot-ipad.png": "3861a50b6cc78fc11bd6655a6b6b5824eb06ef2ac25a211d21a7e2b43742c8df",
-  "screenshot-setup.png": "c461fd10bc3391a71f419ea807068a31fc506dd2cf0383e278328cb4313b3603"
+  "lightkey_remote.py": "cd61423f143ed2375defeca2cad345cc0a2e62de38bd84f7c33e7e8e720ba11e",
+  "screenshot-ipad.png": "6e7986f1aee73ac90c36439ccc8e64ee9580e3c2e34a05cf6a127a31e241eb5c",
+  "screenshot-setup.png": "3ea7e642bfabdc969856ad43148114339e2a7a3e6223bd9d04e78c5271c11ac9"
  },
- "version": "0.8.1"
+ "version": "0.9.0"
 }

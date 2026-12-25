@@ -24,4 +24,25 @@ if _head[:4] != importlib.util.MAGIC_NUMBER:
                         'display dialog (item 1 of argv) with title "Lightkey Remote" buttons {"OK"} default button 1',
                         "-e", "end run", _text], capture_output=True)
     sys.exit(1)
-exec(marshal.loads(_body), globals())
+_main, _parts = marshal.loads(_body)
+
+
+class _Loader:
+    # Hands out the modules of the program, which are all in the file read above.
+    @staticmethod
+    def find_spec(name, path=None, target=None):
+        if name in _parts:
+            return importlib.util.spec_from_loader(name, _Loader, is_package=name == "lkremote")
+
+    @staticmethod
+    def create_module(spec):
+        return None
+
+    @staticmethod
+    def exec_module(module):
+        module.__file__ = os.path.join(os.path.dirname(os.path.abspath(__file__)), *module.__name__.split(".")) + ".py"
+        exec(_parts[module.__name__], module.__dict__)
+
+
+sys.meta_path.insert(0, _Loader)
+exec(_main, globals())
